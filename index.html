@@ -3,36 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex">
-<title>DOMAIN TAKEN OVER</title>
+<title>Domain takeover: proof of concept</title>
 <style>
-html,body{margin:0;min-height:100%;background:#0a0000;color:#f2f2f2}
-body{font:17px/1.55 ui-monospace,SFMono-Regular,Menlo,monospace;padding:8vh 1.25rem}
-main{max-width:46rem;margin:0 auto;border:3px solid #ff1f1f;padding:2rem;box-shadow:0 0 40px #ff1f1f55}
-.tag{display:inline-block;background:#ff1f1f;color:#000;font-weight:700;padding:.2rem .6rem;letter-spacing:.15em}
-h1{font-size:2.6rem;line-height:1.1;margin:1rem 0;color:#ff1f1f;text-transform:uppercase}
-h2{font-size:1.1rem;color:#ff8080;margin-top:2rem;text-transform:uppercase;letter-spacing:.08em}
-li{margin:.4rem 0}
-.host{color:#fff;background:#3a0000;padding:.1rem .4rem}
-.fine{margin-top:2.5rem;padding-top:1rem;border-top:1px solid #551111;color:#b9b9b9;font-size:.85rem}
+body{font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;max-width:42rem;margin:12vh auto;padding:0 1.25rem;color:#1f2328;background:#fff}
+.label{font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#b42318}
+h1{font-size:1.75rem;line-height:1.25;margin:.4rem 0 1.2rem}
+h2{font-size:1rem;margin:1.8rem 0 .4rem}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f3f4f6;padding:.1em .35em;border-radius:4px}
+li{margin:.3rem 0}
+.note{margin-top:2rem;padding-top:1rem;border-top:1px solid #d8dee4;color:#57606a;font-size:.9rem}
 </style>
 </head>
 <body>
-<main>
-<span class="tag">SECURITY ALERT</span>
-<h1>This domain has been taken over</h1>
-<p>The hostname <span class="host" id="h">you are visiting</span> is no longer under the control of the team that ran it.</p>
-<p>Its DNS record was left pointing at a hosting provider after the real service was deleted. A stranger with a free account claimed it in under five minutes. No password, no approval and no proof of ownership was needed.</p>
-<h2>Whoever holds this hostname can</h2>
+<div class="label">Security notice</div>
+<h1>Domain takeover: proof of concept</h1>
+<p>The hostname <code id="h">this hostname</code> has been taken over. The content you are reading is not served by the team that operated the original service.</p>
+<h2>How it happened</h2>
+<p>The DNS record for this hostname still points at a hosting provider, but the service it pointed to was deleted. An unrelated account at that provider added the hostname to a new site. The provider accepted it and issued a TLS certificate, with no proof of ownership beyond the existing DNS record.</p>
+<h2>What this allows</h2>
 <ul>
-<li>Serve any page here under a valid TLS certificate, with the padlock showing.</li>
-<li>Imitate a login screen and collect whatever is typed into it.</li>
-<li>Receive cookies and tokens your browser sends to this domain.</li>
-<li>Answer any application that still calls this address, with any response they choose.</li>
+<li>Serving arbitrary content on this hostname over valid HTTPS.</li>
+<li>Presenting a sign-in page that appears to belong to the original service.</li>
+<li>Receiving cookies and tokens that browsers send to this domain.</li>
+<li>Responding to any application that still calls this address.</li>
 </ul>
-<h2>Do not trust anything served from this address</h2>
-<p>Do not sign in here. Do not enter keys, seed phrases, passwords or codes. If an application sent you to this address, it is calling an endpoint that no longer belongs to its operator.</p>
-<p class="fine">This page is a demonstration authorized by the owner of the domain. Nothing is collected and no script on this page sends data anywhere. The hostname is being held until its DNS record is removed. 2026-12-21</p>
-</main>
-<script>document.getElementById("h").textContent=location.hostname</script>
+<h2>If you arrived here from an application</h2>
+<p>That application is calling an endpoint that has been retired. Do not enter credentials, keys or codes on this hostname.</p>
+<p class="note">This page is static and collects no data. 2026-12-21</p>
 </body>
 </html>
