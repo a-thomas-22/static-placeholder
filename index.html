@@ -3,12 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex">
-<title>Parked hostname</title>
-<style>body{font:16px/1.5 system-ui,sans-serif;max-width:36rem;margin:20vh auto;padding:0 1rem;color:#222}h1{font-size:1.4rem}</style>
+<title>Proof of DNS takeover</title>
+<style>body{font:16px/1.5 system-ui,sans-serif;max-width:40rem;margin:15vh auto;padding:0 1rem;color:#222}h1{font-size:1.5rem;color:#b00020}code{background:#f2f2f2;padding:.1em .3em;border-radius:3px}</style>
 </head>
 <body>
-<h1>This hostname is parked</h1>
-<p>It is held by Offchain Labs SRE as part of a DNS cleanup test. No service runs here and nothing is collected.</p>
+<h1>Proof of concept: this hostname has been taken over</h1>
+<p>You are seeing this page on a hostname whose DNS record still points at a hosting provider, after the service it pointed to was deleted.</p>
+<p>This page is served from a hosting account that has no connection to the team that owned the original service. The provider accepted the hostname and issued a TLS certificate for it with no proof of ownership beyond the existing DNS record.</p>
+<p>This is a controlled test run by Offchain Labs SRE on a domain Offchain Labs owns. No service runs here, nothing is collected, and the hostname is being held until its DNS record is removed.</p>
 <p>If an application sent you to this address, it is using an endpoint that has been retired.</p>
+<p>Test date: 2026-12-21</p>
 </body>
 </html>
