@@ -3,32 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex">
-<title>Domain takeover: proof of concept</title>
-<style>
-body{font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;max-width:42rem;margin:12vh auto;padding:0 1.25rem;color:#1f2328;background:#fff}
-.label{font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#b42318}
-h1{font-size:1.75rem;line-height:1.25;margin:.4rem 0 1.2rem}
-h2{font-size:1rem;margin:1.8rem 0 .4rem}
-code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;background:#f3f4f6;padding:.1em .35em;border-radius:4px}
-li{margin:.3rem 0}
-.note{margin-top:2rem;padding-top:1rem;border-top:1px solid #d8dee4;color:#57606a;font-size:.9rem}
-</style>
+<title>POC test</title>
+<style>body{font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif;max-width:32rem;margin:25vh auto;padding:0 1.25rem;color:#57606a;text-align:center}</style>
 </head>
 <body>
-<div class="label">Security notice</div>
-<h1>Domain takeover: proof of concept</h1>
-<p>The hostname <code id="h">this hostname</code> has been taken over. The content you are reading is not served by the team that operated the original service.</p>
-<h2>How it happened</h2>
-<p>The DNS record for this hostname still points at a hosting provider, but the service it pointed to was deleted. An unrelated account at that provider added the hostname to a new site. The provider accepted it and issued a TLS certificate, with no proof of ownership beyond the existing DNS record.</p>
-<h2>What this allows</h2>
-<ul>
-<li>Serving arbitrary content on this hostname over valid HTTPS.</li>
-<li>Presenting a sign-in page that appears to belong to the original service.</li>
-<li>Receiving cookies and tokens that browsers send to this domain.</li>
-<li>Responding to any application that still calls this address.</li>
-</ul>
-<h2>If you arrived here from an application</h2>
-<p>That application is calling an endpoint that has been retired. Do not enter credentials, keys or codes on this hostname.</p>
-<p class="note">This page is static and collects no data. 2026-12-21</p>
+<p>POC test page.</p>
 </body>
 </html>
